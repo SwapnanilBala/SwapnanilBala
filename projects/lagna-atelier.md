@@ -10,7 +10,7 @@
 
 Vedic astrology engine: birth charts across six ayanamshas and six house systems, dasha timelines, yoga detection, AI palm reading and answers drawn from three classical texts, in seven languages.
 
-**2,066 tests** · **20 divisional charts** · **51 yogas detected**
+**2,393 tests** · **20 divisional charts** · **51 yogas detected**
 
 **Stack:** `Next.js` `TypeScript` `astronomy-engine` `Neon + Drizzle + pgvector` `Claude`  
 **Live:** [lagnaatelier.site](https://lagnaatelier.site/)  

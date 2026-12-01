@@ -59,7 +59,7 @@ When I'm not at a screen: motorcycles and the gym ([@tales_of_swap](https://www.
   <a href="projects/lagna-atelier.md"><img src="assets/projects/lagna-atelier/hero.webp" alt="Lagna Atelier screenshots" width="100%"></a>
   <h3>Lagna Atelier</h3>
   <p>Vedic astrology engine: birth charts across six ayanamshas and six house systems, dasha timelines, yoga detection, AI palm reading and answers drawn from three classical texts, in seven languages.</p>
-  <p><sub>2,066 tests · 20 divisional charts · 51 yogas detected</sub></p>
+  <p><sub>2,393 tests · 20 divisional charts · 51 yogas detected</sub></p>
   <p><code>Next.js</code> <code>TypeScript</code> <code>astronomy-engine</code> <code>Neon + Drizzle + pgvector</code> <code>Claude</code></p>
   <p><a href="https://lagnaatelier.site/"><b>Live app ↗</b></a> · <a href="https://github.com/SwapnanilBala/Large_Astro_Web_App">Code</a> · <a href="projects/lagna-atelier.md">Gallery · 8 screens</a></p>
 </td>
